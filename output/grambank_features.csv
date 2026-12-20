@@ -1,0 +1,56 @@
+ID,Name
+GB042,Is there productive overt morphological singular marking on nouns?
+GB043,Is there productive morphological dual marking on nouns?
+GB044,Is there productive morphological plural marking on nouns?
+GB070,Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?
+GB072,Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?
+GB079,"Do verbs have prefixes/proclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?"
+GB080,"Do verbs have suffixes/enclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?"
+GB081,Is there productive infixation in verbs?
+GB082,Is there overt morphological marking of present tense on verbs?
+GB083,Is there overt morphological marking on the verb dedicated to past tense?
+GB084,Is there overt morphological marking on the verb dedicated to future tense?
+GB086,Is a morphological distinction between perfective and imperfective aspect available on verbs?
+GB089,Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?
+GB090,Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?
+GB091,Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?
+GB092,Can the A argument be indexed by a prefix/proclitic on the verb in the simple main clause?
+GB093,Can the P argument be indexed by a suffix/enclitic on the verb in the simple main clause?
+GB094,Can the P argument be indexed by a prefix/proclitic on the verb in the simple main clause?
+GB103,Is there a benefactive applicative marker on the verb (including indexing)?
+GB104,Is there an instrumental applicative marker on the verb (including indexing)?
+GB107,"Can standard negation be marked by an affix, clitic or modification of the verb?"
+GB108,Is there directional or locative morphological marking on verbs?
+GB113,Are there verbal affixes or clitics that turn intransitive verbs into transitive ones?
+GB114,Is there a phonologically bound reflexive marker on the verb?
+GB115,Is there a phonologically bound reciprocal marker on the verb?
+GB119,"Can mood be marked by an inflecting word (""auxiliary verb"")?"
+GB120,"Can aspect be marked by an inflecting word (""auxiliary verb"")?"
+GB121,"Can tense be marked by an inflecting word (""auxiliary verb"")?"
+GB147,Is there a morphological passive marked on the lexical verb?
+GB148,Is there a morphological antipassive marked on the lexical verb?
+GB149,Is there a morphologically marked inverse on verbs?
+GB151,"Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause (""switch reference"")?"
+GB152,Is there a morphologically marked distinction between simultaneous and sequential clauses?
+GB155,Are causatives formed by affixes or clitics on verbs?
+GB165,Is there productive morphological trial marking on nouns?
+GB166,Is there productive morphological paucal marking on nouns?
+GB170,Can an adnominal property word agree with the noun in gender/noun class?
+GB171,Can an adnominal demonstrative agree with the noun in gender/noun class?
+GB172,Can an article agree with the noun in gender/noun class?
+GB177,"Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?"
+GB184,Can an adnominal property word agree with the noun in number?
+GB185,Can an adnominal demonstrative agree with the noun in number?
+GB186,Can an article agree with the noun in number?
+GB187,Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?
+GB188,Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?
+GB198,Can an adnominal numeral agree with the noun in gender/noun class?
+GB275,Is there a bound comparative degree marker on the property word in a comparative construction?
+GB285,Can polar interrogation be marked by a question particle and verbal morphology?
+GB286,Can polar interrogation be indicated by overt verbal morphology only?
+GB298,"Can standard negation be marked by an inflecting word (""auxiliary verb"")?"
+GB312,Is there overt morphological marking on the verb dedicated to mood?
+GB430,Can adnominal possession be marked by a prefix on the possessor?
+GB431,Can adnominal possession be marked by a prefix on the possessed noun?
+GB432,Can adnominal possession be marked by a suffix on the possessor?
+GB433,Can adnominal possession be marked by a suffix on the possessed noun?

@@ -1,0 +1,8 @@
+numpy==2.5.1
+pandas
+scipy
+datasets==5.0.1
+transformers==5.15.0
+tiktoken==0.13.0
+tokenizers==0.22.2
+huggingface_hub
