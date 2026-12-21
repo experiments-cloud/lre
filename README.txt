@@ -16,4 +16,4 @@ WALS release 2020.6 (tag v2020.6 of cldf-datasets/wals)
 Grambank and Glottolog: master branch on 20 December 2026
 NTREX-128: main branch of MicrosoftTranslator/NTREX on 20 December 2026
 
-Code under the MIT licence (LICENSE). Derived data (counts_v2.json.gz, salida/) under CC BY 4.0. FLORES+ is CC BY-SA 4.0, NTREX-128 CC BY-SA 4.0, Grambank, Glottolog and WALS CC BY 4.0.
+Code under the MIT licence (LICENSE). Derived data (counts_v2.json.gz, output/) under CC BY 4.0. FLORES+ is CC BY-SA 4.0, NTREX-128 CC BY-SA 4.0, Grambank, Glottolog and WALS CC BY 4.0.
