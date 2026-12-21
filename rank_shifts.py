@@ -51,6 +51,16 @@ for tok, g in R.groupby("tok"):
                       var_share_cov=2 * np.cov(ls, lg)[0, 1] / lw.var()))
 pd.DataFrame(rows).set_index("tokenizer").to_csv(f"{a.outdir}/independence.csv")
 
+rows = []
+for tok, g in R.groupby("tok"):
+    s2, w2 = g.r_sent > 2, g.r_word > 2
+    row = dict(tokenizer=tok, n=len(g), above2_sent=int(s2.sum()), above2_word=int(w2.sum()),
+               above2_sent_not_word=int((s2 & ~w2).sum()), above2_word_not_sent=int((~s2 & w2).sum()))
+    for k in (10, 20, 30):
+        row[f"top{k}_overlap"] = len(set(g.nlargest(k, "r_sent").lang) & set(g.nlargest(k, "r_word").lang))
+    rows.append(row)
+pd.DataFrame(rows).set_index("tokenizer").to_csv(f"{a.outdir}/threshold_topk_{a.split}.csv")
+
 mm = M.mean_shift
 same_dir = int((((M.min_shift > 0) | (M.max_shift < 0)) & (mm.abs() >= 25)).sum())
 print("max log identity error", (np.log(R.r_word) - np.log(R.r_sent) - np.log(R.wps_ratio)).abs().max())
