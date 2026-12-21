@@ -4,7 +4,7 @@ cost_ratios.py      cost ratios with bootstrap intervals, rank agreement, Latin-
 rank_shifts.py      rank shifts, words-per-sentence statistics, one row per language, premium threshold and top-k overlap
 grammar_index.py    Grambank index and its correlations, with cut-off sensitivity; downloads Grambank, Glottolog and WALS
 second_corpus.py    words-per-sentence ratio on NTREX-128 against FLORES+; downloads NTREX-128
-salida/             output of the analysis scripts
+output/             output of the analysis scripts
 
 python cost_ratios.py counts_v2.json.gz
 python rank_shifts.py counts_v2.json.gz
