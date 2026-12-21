@@ -1,7 +1,7 @@
 counts_v2.json.gz   token, word, character and byte counts per sentence, FLORES+ devtest and dev, seven tokenizers
 count_tokens.py     builds the counts file (the Llama and Gemma tokenizers need a Hugging Face login)
 cost_ratios.py      cost ratios with bootstrap intervals, rank agreement, Latin-script ranks
-rank_shifts.py      rank shifts, words-per-sentence statistics, one row per language
+rank_shifts.py      rank shifts, words-per-sentence statistics, one row per language, premium threshold and top-k overlap
 grammar_index.py    Grambank index and its correlations, with cut-off sensitivity; downloads Grambank, Glottolog and WALS
 second_corpus.py    words-per-sentence ratio on NTREX-128 against FLORES+; downloads NTREX-128
 salida/             output of the analysis scripts
