@@ -1,0 +1,8 @@
+tokenizer,n,above2_sent,above2_word,above2_sent_not_word,above2_word_not_sent,top10_overlap,top20_overlap,top30_overlap
+deepseek-v3,215,133,127,22,16,9,18,25
+gemma-2-9b,215,92,93,24,25,9,18,25
+gpt-4_cl100k,215,155,150,20,15,7,19,28
+gpt-4o_o200k,215,51,76,11,36,10,18,22
+llama-3-8b,215,134,128,19,13,8,19,29
+mistral-7b-v0.3,215,147,145,21,19,8,19,27
+qwen2.5-7b,215,136,132,20,16,7,18,26
